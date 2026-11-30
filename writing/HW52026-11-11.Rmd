@@ -56,7 +56,8 @@ plot_homicides <- homicides %>%
   theme_dark() +
   labs(x = "Date", y = "Monthly homicides", fill = NULL) +
   ggtitle("Homicides in Baltimore, MD") +
-  theme(legend.position = "bottom")
+  theme(legend.position = "bottom") +
+  geom_vline(xintercept = as.Date("2015-04-01"), color = "red", linetype = 2)
 
 plot_homicides
 ```
