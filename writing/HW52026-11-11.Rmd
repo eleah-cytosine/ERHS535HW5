@@ -54,8 +54,9 @@ plot_homicides <- homicides %>%
   geom_smooth(stat = "count", mapping = aes(x = year_month), method = "gam") +
   scale_fill_manual(values = c("Summer" = "lightgray", "Winter" = "lightblue")) +
   theme_dark() +
-  labs(x = "Date", y = "Monthly homicides") +
-  ggtitle("Homicides in Baltimore, MD")
+  labs(x = "Date", y = "Monthly homicides", fill = NULL) +
+  ggtitle("Homicides in Baltimore, MD") +
+  theme(legend.position = "bottom")
 
 plot_homicides
 ```
