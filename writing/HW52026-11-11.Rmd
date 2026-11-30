@@ -28,3 +28,15 @@ homicides <- homicides %>%
    mutate(reported_date = ymd(reported_date))
 ```
 
+```{r season}
+homicides <- homicides %>%
+  mutate(month_seperate = month(reported_date),
+         season = case_when(month_seperate > 10.5 | month_seperate < 4.5 ~ "Winter",
+         month_seperate > 4.5 & month_seperate < 10.5 ~ "Summer"))
+```
+
+
+
+
+
+
