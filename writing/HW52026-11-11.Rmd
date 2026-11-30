@@ -35,6 +35,10 @@ homicides <- homicides %>%
          month_seperate > 4.5 & month_seperate < 10.5 ~ "Summer"))
 ```
 
+```{r baltimore}
+homicides <- homicides %>%
+  filter(city == "Baltimore")
+```
 
 
 
