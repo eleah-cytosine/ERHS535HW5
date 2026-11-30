@@ -1,0 +1,26 @@
+---
+title: "Read Me"
+author: "Eleah Flockhart"
+date: "2026-11-29"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+
+
+
+```{r}
+
+```
+
+
+
+```{r}
+
+```
+
+
