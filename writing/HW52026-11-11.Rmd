@@ -47,7 +47,7 @@ homicides <- homicides %>%
 
 
 
-```{r plot}
+```{r plot, fig.height = 2, fig.width = 7}
 plot_homicides <- homicides %>%
   ggplot() +
   geom_bar(aes(x = year_month, color = season)) +
