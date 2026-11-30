@@ -40,6 +40,20 @@ homicides <- homicides %>%
   filter(city == "Baltimore")
 ```
 
+```{r month_year}
+homicides <- homicides %>%
+  mutate(year_month = floor_date(reported_date, unit = "month"))
+```
+
+
+
+```{r plot}
+plot_homicides <- homicides %>%
+  ggplot(aes(x = reported_date)) +
+  geom_bar()
+
+plot_homicides
+```
 
 
 
