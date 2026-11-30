@@ -52,7 +52,8 @@ plot_homicides <- homicides %>%
   ggplot() +
   geom_bar(aes(x = year_month, fill = season)) +
   geom_smooth(stat = "count", mapping = aes(x = year_month), method = "gam") +
-  scale_fill_manual(values = c("Summer" = "lightgray", "Winter" = "lightblue"))
+  scale_fill_manual(values = c("Summer" = "lightgray", "Winter" = "lightblue")) +
+  theme_dark()
 
 plot_homicides
 ```
