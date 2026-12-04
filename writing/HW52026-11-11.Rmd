@@ -48,10 +48,16 @@ homicides <- homicides %>%
 
 
 ```{r plot, fig.height = 2, fig.width = 7}
+homicides_count <- homicides %>% 
+  group_by(year_month) %>%
+  summarize(n = n())
+
+
 plot_homicides <- homicides %>%
   ggplot() +
   geom_bar(aes(x = year_month, fill = season), color = "gray") +
-  geom_smooth(stat = "count", mapping = aes(x = year_month), method = "loess", span = 5) +
+  #geom_smooth(stat = "smooth", mapping = aes(x = year_month, y = count(homicides)), method = "loess", span = 5) +
+  geom_smooth(data = homicides_count, mapping = aes(x = year_month, y = n), stat = "smooth", span = 0.1, level = 0) +
   scale_fill_manual(values = c("Summer" = "lightgray", "Winter" = "lightblue")) +
   theme_dark() +
   labs(x = "Date", y = "Monthly homicides", fill = NULL) +
