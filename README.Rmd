@@ -1,7 +1,7 @@
 ---
 title: "Read Me"
 author: "Eleah Flockhart"
-date: "2026-11-29"
+date: "2026-12-03"
 output: pdf_document
 ---
 
@@ -9,18 +9,17 @@ output: pdf_document
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
-## R Markdown
+## Read Me File
+
+Homework 5 github repository
 
 
 
-```{r}
-
-```
 
 
 
-```{r}
 
-```
+
+
 
 
